@@ -71,7 +71,7 @@ Bine ați venit în portofoliul meu! Aici găsiți lucrările de laborator la di
 
 - **Descriere:** Aplicația află poziția utilizatorului (`expo-location`) și caută cafenele pe o rază de 1,5 km, folosind date din OpenStreetMap (Overpass API). Rezultatele apar pe o hartă (`react-native-maps`) și într-o listă. Distanța până la fiecare cafenea este calculată cu formula Haversine, iar lista este ordonată de la cea mai apropiată. Dacă interogarea eșuează sau nu există rezultate, aplicația afișează un mesaj și trece la date demonstrative. Poziția este urmărită în timp real (`watchPositionAsync`, la fiecare ~25 m), cu oprirea urmăririi când ecranul se închide. Din aplicație se poate deschide traseul către cafeneaua aleasă în Google Maps.
 - **Arhivă cu codul:** [Descarcă lab8.zip](lab8/lab8.zip)
-- **Link util:** [Deschide în Snack](https://snack.expo.dev/@[login]/lab8)
+- **Link util:** [Deschide în Snack](https://snack.expo.dev/@vane0k/8f060d?platform=android)
 - **Demonstrație video:**
 
   ![Demo Lab 8](videos/lab8.gif)
