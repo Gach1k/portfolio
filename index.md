@@ -104,7 +104,7 @@ Bine ați venit în portofoliul meu! Aici găsiți lucrările de laborator la di
 
 - **Descriere:** Aplicația „Build Info” afișează informații despre build-ul în care rulează: numele din `app.json`, platforma, mediul de execuție (Expo Go sau build de release), ID-ul aplicației, versiunea cu codul de build, mediul (`EXPO_PUBLIC_APP_ENV`) și gazda serverului API. Cu ea am comparat comportamentul în Expo Go și în APK, inclusiv diferența dintre citirea statică a variabilelor `process.env.EXPO_PUBLIC_*`, care sunt înlocuite la compilare, și citirea dinamică, care nu este. APK-ul este generat cu EAS Build, folosind în `eas.json` profilul `preview` (tip APK, versiune incrementată automat, variabile de mediu pentru build). Funcțiile de formatare sunt separate în `buildInfo.js` și verificate cu un mic test.
 - **Arhivă cu codul:** [Descarcă lab11.zip](lab11/lab11.zip)
-- **Link util:** [Descarcă APK-ul]((https://github.com/Gach1k/portfolio/releases/download/v1.0.0/build-info.apk))
+- **Link util:** [Descarcă APK-ul](https://github.com/Gach1k/portfolio/releases/download/v1.0.0/build-info.apk)
 - **Demonstrație video:**
 
   ![Demo Lab 11](videos/lab11.gif)
