@@ -37,11 +37,11 @@ Bine ați venit în portofoliul meu! Aici găsiți lucrările de laborator la di
 ## Laboratorul 5.2: Bară de progres și cronometru cu hook-uri React
 
 - **Descriere:** Două componente independente, construite cu `useState`, `useEffect` și `setInterval`. Prima este o bară de progres care simulează o încărcare: la apăsarea butonului Start crește cu 10% la fiecare 400 ms, afișează valoarea în procente și se oprește singură la 100%. A doua este un cronometru în format minute:secunde, cu butoanele Start, Stop și Reset. În ambele componente intervalul este oprit corect (`clearInterval`) când nu mai este necesar.
-- **Arhivă cu codul:** [Descarcă lab5_s2.zip](lab5_s2/lab5_2.zip)
+- **Arhivă cu codul:** [Descarcă lab5_s2.zip](lab5_s2/lab5_s2.zip)
 - **Link util:** [Deschide în Snack](https://snack.expo.dev/@vane0k/33857e)
 - **Demonstrație video:**
 
-  ![Demo Lab 5.2](videos/lab5_s2.gif)
+  ![Demo Lab 5.2](videos/lab5_2.gif)
 
 ---
 
